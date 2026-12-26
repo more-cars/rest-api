@@ -2,4 +2,5 @@ name: gke-prod
 color: "#CE4F3B"
 variables:
   - name: baseUrl
-    value: https://api.prod.more-cars.net
+    value: https://api.more-cars.net
+    description: ""
